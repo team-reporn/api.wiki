@@ -1,5 +1,5 @@
 # Users
-## Login
+## Ask for login
 
     POST http://api.reporn.remiruc.com/api/login
 .
