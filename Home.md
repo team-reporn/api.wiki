@@ -1,4 +1,4 @@
 # Summary
 ## Use the api
-### Users
-### [1. Login](https://github.com/team-reporn/api/wiki/users)
+### 1.Users
+### [a. Login](https://github.com/team-reporn/api/wiki/users-login)
