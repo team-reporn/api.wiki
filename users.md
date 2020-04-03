@@ -11,7 +11,7 @@
         "password": "string"
     }
 
-### Respons
+### Response
 #### Login successful :
     {
         "email": "string",
