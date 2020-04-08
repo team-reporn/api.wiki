@@ -6,7 +6,7 @@
 
 #### Body :
     {
-        "mail": "string",
+        "email": "string",
         "login": "string",
         "password": "string"
     }
