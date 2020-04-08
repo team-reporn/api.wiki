@@ -1,4 +1,3 @@
-# Users
 ## Ask for login
 ### Request
 
